@@ -141,17 +141,17 @@ The project followed a structured design approach:
 
 ## Screenshots
 
-### Figure 1 – Home Page
-![CareerConnect Home Page](home.png)
+### Home Page
+![CareerConnect Home Page](Home.png)
 
-### Figure 2 – Dashboard
-![CareerConnect Dashboard](dashboard.png)
+### Dashboard
+![CareerConnect Dashboard](Dashboard.png)
 
-### Figure 3 – Job Discovery and AI Career Tools
-![Find Jobs and AI Career Tools](find%20jobs%20plus%20AI%20career%20tools.png)
+### Job Discovery and AI Career Tools
+![Find Jobs and AI Career Tools](Find%20Jobs%20%2B%20AI%20Career%20Tools.png)
 
-### Figure 4 – My Applications and My Profile
-![My Applications and My Profile](my%20applications%20plus%20my%20portfolio.png)
+### My Applications and My Profile
+![My Applications and My Profile](My%20Applications%20%2B%20My%20Porfile.png)
 
 ## Project Links
 
